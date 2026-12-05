@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yt-manager — private YouTube channel tool</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1d1d1f; background: #fafafa; margin: 0; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 8px; }
+  h2 { font-size: 1.35rem; margin: 48px 0 8px; padding-top: 24px; border-top: 1px solid #ddd; }
+  h3 { font-size: 1.05rem; margin: 24px 0 4px; }
+  p, li { margin: 6px 0; }
+  .lead { color: #555; font-size: 1.1rem; }
+  .small { color: #666; font-size: 0.9rem; }
+  a { color: #0b57d0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>yt-manager</h1>
+  <p class="lead">A private tool that helps one creator manage his own YouTube channels.</p>
+
+  <p>yt-manager is used only by its owner. It connects to the owner's own YouTube channels through the YouTube Data API and the YouTube Analytics API to:</p>
+  <ul>
+    <li>upload the owner's own original videos, after he has reviewed and approved each one;</li>
+    <li>update titles, descriptions, tags, thumbnails and playlists on those videos;</li>
+    <li>read channel and video statistics for a private weekly report.</li>
+  </ul>
+  <p>It is not offered to the public, has no other users, and does not access anyone else's channel or data.</p>
+
+  <h2 id="privacy">Privacy policy</h2>
+  <p class="small">Effective 6 December 2026</p>
+
+  <h3>Use of YouTube API Services</h3>
+  <p>yt-manager uses YouTube API Services. By using yt-manager you agree to the
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+    Google's handling of data is described in the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h3>What data is accessed</h3>
+  <p>With the account owner's permission (Google OAuth sign-in), yt-manager accesses only the owner's own YouTube channels:</p>
+  <ul>
+    <li>channel details: name, ID and public statistics such as subscriber, view and video counts;</li>
+    <li>the owner's videos and playlists, and their metadata;</li>
+    <li>YouTube Analytics reports for the owner's channels, such as views, watch time and retention.</li>
+  </ul>
+  <p>It does not collect data about viewers or other YouTube users. It does not read or post comments.</p>
+
+  <h3>How the data is used</h3>
+  <p>Data is used only to upload and manage the owner's own videos and to prepare private performance reports for the owner. It is never sold, shared for advertising, or given to third parties, except the service provider below, which processes it only to make the API requests.</p>
+
+  <h3>Service provider</h3>
+  <p>Sign-in tokens are stored by, and API requests are sent through, <a href="https://composio.dev">Composio</a>, an integration service that acts on the owner's instructions. See
+    <a href="https://composio.dev/privacy">Composio's privacy policy</a>.</p>
+
+  <h3>Storage and retention</h3>
+  <p>yt-manager does not keep a long-term copy of YouTube API data. Statistics are fetched again from the API when a report is made. Summary numbers in the owner's private reports are kept only as long as he needs them. API data that isn't refreshed is deleted within 30 days.</p>
+
+  <h3>Revoking access</h3>
+  <p>Access can be removed at any time on the
+    <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.
+    Removing it stops all API access immediately.</p>
+
+  <h3>Cookies</h3>
+  <p>This page uses no cookies, analytics or trackers.</p>
+
+  <h3>Contact</h3>
+  <p>Questions about this policy: <a href="mailto:luckyfujinami@gmail.com">luckyfujinami@gmail.com</a></p>
+</main>
+</body>
+</html>
